@@ -1,0 +1,52 @@
+# Qt 生成的文件
+*.pro.user
+*.pro.user.*
+*.autosave
+*.qmlproject.user
+*.qmlproject.user.*
+
+# C++ 编译产物
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.exe
+*.dll
+*.dylib
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Qt 编译目录
+build-*
+debug/
+release/
+
+# 编译器生成的临时文件
+Makefile*
+*.Debug
+*.Release
+
+# IDE 文件
+.vscode/
+.idea/
+*.code-workspace
+
+# 模型文件（通常很大，不建议提交到仓库）
+*.onnx
+*.pt
+*.pth
+*.weights
+
+# 测试图片和视频
+test_images/
+test_videos/
+results/
+
+# macOS
+.DS_Store
+
+# 其他
+*.log
+*.tmp
